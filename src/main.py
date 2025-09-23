@@ -1,5 +1,6 @@
 from work_package.parser import WorkPackage, WorkItem, AvailabilitySpec
 from erasure.encoder import encode_rs, decode_rs, WE, K, N
+from work_package.manifest import build_manifest
 
 def demo():
     # Dummy work-package
@@ -11,7 +12,7 @@ def demo():
         export_count=1,
         work_items=[WorkItem(id="1", program_hash="0x123", input_data="0x456", gas_limit=1000)]
     )
-    print("✅ Work-package validated:", wp.dict())
+    print("✅ Work-package validated:", wp.model_dump())
 
     # Erasure coding demo
     data = b"A" * (WE * K)   # 342 * 684 bytes = full block
@@ -21,6 +22,8 @@ def demo():
     recovered = decode_rs(shards)
     print("✅ Data recovered OK:", recovered[:20], "...")
 
+    manifest_path = build_manifest(wp, shards)
+    print(f"✅ Manifest written to {manifest_path}")
+
 if __name__ == "__main__":
     demo()
-
