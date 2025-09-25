@@ -1,6 +1,7 @@
 from work_package.parser import WorkPackage, WorkItem, AvailabilitySpec
 from erasure.encoder import encode_rs, decode_rs, WE, K, N
 from work_package.manifest import build_manifest
+from guarantee.extrinsic import build_guarantee_extrinsic_json
 
 def demo():
     # Dummy work-package
@@ -24,6 +25,17 @@ def demo():
 
     manifest_path = build_manifest(wp, shards)
     print(f"✅ Manifest written to {manifest_path}")
+
+
+     # Build guarantee extrinsic JSON (signed) using JAM_GUARANTEE_KEY or created key
+    extrinsic_path = build_guarantee_extrinsic_json(
+        manifest_path=manifest_path,
+        work_digest=wp.work_digest,
+        core_index=0,   # adjust if needed
+        key_env="0x1f1e1d1c1b1a191817161514131211100f0e0d0c0b0a09080706050403020100",
+        outdir="extrinsics"
+    )
+    print(f"✅ Guarantee extrinsic JSON written to {extrinsic_path}")
 
 if __name__ == "__main__":
     demo()
