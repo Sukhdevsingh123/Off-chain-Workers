@@ -3,9 +3,9 @@
   "availability": {
     "p": 1,
     "l": 2,
-    "u": 3,
-    "e": 4,
-    "n": 5
+    "u": "0xa22e4b9380f2eefe1476fa3811e168565902d485c8429de6ff301ec76290f9fc",
+    "e": "0xa0cc601fcea073b9aa3d4b9a4c5a04ee6f6ce278dbf553a69b0cc60ab97cdfa2",
+    "n": 1
   },
   "num_shards": 1023,
   "piece_size": 2736,
