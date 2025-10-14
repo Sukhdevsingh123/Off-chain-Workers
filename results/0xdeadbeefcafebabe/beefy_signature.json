@@ -1,0 +1,132 @@
+{
+  "phase": "M2",
+  "step": "beefy_signature",
+  "work_digest": "0xdeadbeefcafebabe",
+  "timestamp": 1760439557,
+  "data": {
+    "guarantee": {
+      "status": "completed",
+      "shards_created": 1023,
+      "manifest_path": "manifests/0xdeadbeefcafebabe.json",
+      "extrinsic_path": "extrinsics/guarantee_0xdeadbeefcafebabe.json"
+    },
+    "availability": {
+      "status": "completed",
+      "availability_threshold_met": true,
+      "ea_extrinsic": null,
+      "validators_participated": 3
+    },
+    "audit": {
+      "status": "completed",
+      "audit_assigned": true,
+      "audit_result": "invalid",
+      "judgment_extrinsic": {
+        "type": "EG",
+        "extrinsic_type": "judgment",
+        "payload": {
+          "work_digest": "0xdeadbeefcafebabe",
+          "validator_id": "validator_demo",
+          "audit_result": "invalid",
+          "evidence": {
+            "verification_failed": true,
+            "claimed_hash": "0x88ac99116a1059c25f1dbdfe7742444c351b202179dc23e37d175d8a4d331ff4",
+            "actual_hash": "88ac99116a1059c25f1dbdfe7742444c351b202179dc23e37d175d8a4d331ff4",
+            "mismatch_reason": "output_verification_failed"
+          },
+          "signature": "0x17d1116b11cd1e53ceb0609a79f4243000f900df6b7bbf6b4ed5f1110c89c48dc53aca30e001204ba9782c8376dd160009e7cc3dcd16227f1452f5c995a3a809",
+          "timestamp": 1760439557,
+          "execution_time_ms": 0
+        }
+      }
+    },
+    "judgment": {
+      "status": "completed",
+      "threshold_met": true,
+      "final_decision": "valid",
+      "judgment_extrinsic": {
+        "type": "EG",
+        "extrinsic_type": "accumulated_judgment",
+        "payload": {
+          "work_digest": "0xdeadbeefcafebabe",
+          "final_decision": "valid",
+          "judgment_status": "valid",
+          "valid_signatures_count": 3,
+          "invalid_signatures_count": 0,
+          "inconclusive_signatures_count": 0,
+          "aggregated_signature": "0x855956d722aa0d92e4130c1b401974f507bd64248d6b3e3675fb4ccc88f63542",
+          "threshold_met": true,
+          "total_validators": 4,
+          "timestamp": 1760439557,
+          "evidence": {
+            "valid_evidence": [
+              {
+                "validator_id": "validator_1",
+                "evidence": {
+                  "verification_passed": true
+                },
+                "timestamp": 1760439557
+              },
+              {
+                "validator_id": "validator_2",
+                "evidence": {
+                  "verification_passed": true
+                },
+                "timestamp": 1760439557
+              },
+              {
+                "validator_id": "validator_demo",
+                "evidence": {
+                  "verification_passed": true
+                },
+                "timestamp": 1760439557
+              }
+            ],
+            "invalid_evidence": [],
+            "inconclusive_evidence": []
+          }
+        }
+      },
+      "judgments_received": 3
+    },
+    "dispute": {
+      "status": "disputes_detected",
+      "disputes_count": 1,
+      "offense_recorded": "offense_invalid_report_offender_validator_1760439557",
+      "dispute_extrinsic": {
+        "type": "ED",
+        "dispute_id": "dispute_0",
+        "work_digest": "0xdeadbeefcafebabe",
+        "offender_id": "offender_validator",
+        "dispute_type": "invalid_report",
+        "evidence": {
+          "verification_failed": true
+        },
+        "timestamp": 1760439557,
+        "reporter_id": "detector_system"
+      }
+    },
+    "beefy": {
+      "status": "completed",
+      "block_hash": "0xblock_hash_for_0xdeadbeefcafebabe",
+      "block_number": 439557,
+      "mmr_root": "0xblock_hash_for_0xdeadbeefcafebabe",
+      "signature_created": true,
+      "distribution_message": {
+        "type": "beefy_signature",
+        "payload": {
+          "block_hash": "0xblock_hash_for_0xdeadbeefcafebabe",
+          "block_number": 439557,
+          "mmr_root": "0xblock_hash_for_0xdeadbeefcafebabe",
+          "validator_id": "validator_demo",
+          "signature": "0xab878ed5838bdfdcbf66d133ab96e1a82eab6ae4e770a87223610f745f1f211c",
+          "epoch": 489010,
+          "timestamp": 1760439557,
+          "mmr_proof": [
+            "0xblock_hash_for_0xdeadbeefcafebabe"
+          ]
+        }
+      }
+    }
+  },
+  "status": "completed"
+}

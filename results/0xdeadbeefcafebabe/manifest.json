@@ -1,0 +1,13 @@
+{
+  "phase": "M1",
+  "step": "manifest_generation",
+  "work_digest": "0xdeadbeefcafebabe",
+  "timestamp": 1760439534,
+  "data": {
+    "manifest_path": "manifests/0xdeadbeefcafebabe.json",
+    "num_shards": 1023,
+    "shard_size": 2736,
+    "data_size": 233928
+  },
+  "status": "completed"
+}

@@ -1,0 +1,12 @@
+{
+  "phase": "M1",
+  "step": "guarantee_extrinsic",
+  "work_digest": "0xdeadbeefcafebabe",
+  "timestamp": 1760439534,
+  "data": {
+    "extrinsic_path": "extrinsics/guarantee_0xdeadbeefcafebabe.json",
+    "work_digest": "0xdeadbeefcafebabe",
+    "core_index": 0
+  },
+  "status": "completed"
+}
